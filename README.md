@@ -1,5 +1,5 @@
 # Tracking-RL
-Adaptive trajectory tracking of Omni-drive robots using Reinforcement learning 
+Adaptive trajectory tracking of Omni-drive robots using Reinforcement learning. Preprint is publicly available at [link](https://www.preprints.org/frontend/manuscript/46efe1fda97143a3c0ccb12054d04938/download_pub).
 
 ## Requirements:
 * matlab/simulink
